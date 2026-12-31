@@ -56,7 +56,7 @@ And there, amid the vast highlands of Central Vietnam, these simple encounters h
 
 <div lang="vi" markdown="1">
 
-## Tiếng Việt: Trước khi rao giảng Tin Mừng, họ đã học tiếng nói của đại ngàn
+## Tiếng Việt: Trước khi rao giảng Tin Mừng, họ đã học tiếng nói của đại ngàn {#tiếng-việt-trước-khi-rao-giảng-tin-mừng-họ-đã-học-tiếng-nói-của-đại-ngàn}
 
 *Kon Tum, giữa thế kỷ XIX. Trên vùng đất Tây Nguyên còn xa lạ với nhiều người từ miền xuôi, những vị thừa sai bắt đầu một công việc tưởng chừng đơn giản: học tiếng nói của người Bahnar.*
 
@@ -66,7 +66,7 @@ Người Bahnar có tiếng nói, có những câu chuyện truyền miệng, ph
 
 Thay vì chỉ dựa vào người phiên dịch, các linh mục Pierre Dourisboure, Jean Combes và Fontaine đã bắt đầu học tiếng Bahnar ngay trong cộng đồng.
 
-### Một quyển sổ nhỏ giữa đại ngàn
+### Một quyển sổ nhỏ giữa đại ngàn {#một-quyển-sổ-nhỏ-giữa-đại-ngàn}
 
 Theo những ghi chép lịch sử của Giáo phận Kon Tum, các vị thừa sai từng xin ở trọ nhà ông Hmur, một người Bahnar có uy tín tại làng Kon Kơxâm, để học ngôn ngữ.
 
@@ -78,7 +78,7 @@ Sau khoảng một tháng rưỡi, họ đã có trong tay một quyển sổ d�
 
 Đó không phải là công việc có thể hoàn thành trong vài ngày. Một từ ngữ có thể mang nhiều sắc thái khác nhau tùy hoàn cảnh sử dụng. Muốn diễn đạt những khái niệm về Thiên Chúa, đức tin, cầu nguyện hay các bí tích, các thừa sai càng phải hiểu sâu hơn về ngôn ngữ và cách suy nghĩ của người bản địa.
 
-### Từ những lời cầu nguyện đầu tiên đến chữ viết Bahnar
+### Từ những lời cầu nguyện đầu tiên đến chữ viết Bahnar {#từ-những-lời-cầu-nguyện-đầu-tiên-đến-chữ-viết-bahnar}
 
 Công việc học tiếng dần mang lại kết quả.
 
@@ -92,7 +92,7 @@ Năm 1870, linh mục Dourisboure hoàn thành một công trình từ vựng Ba
 
 Những trang sách ấy không chỉ là tài liệu phục vụ công cuộc truyền giáo. Chúng còn trở thành một phần di sản ngôn ngữ và văn hóa của vùng đất Tây Nguyên.
 
-### Những người thầy không được nhắc tên
+### Những người thầy không được nhắc tên {#những-người-thầy-không-được-nhắc-tên}
 
 Khi nhìn lại hành trình ấy, chúng ta thường nhớ đến tên tuổi các vị thừa sai đã dành nhiều năm nghiên cứu và biên soạn tài liệu.
 

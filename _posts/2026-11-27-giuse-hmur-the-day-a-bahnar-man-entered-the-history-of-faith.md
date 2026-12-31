@@ -66,7 +66,7 @@ And Hmur's story reminds us that the history of evangelization is not only the h
 
 <div lang="vi" markdown="1">
 
-## Tiếng Việt: Giuse Hmur – ngày một người Bahnar bước vào lịch sử đức tin
+## Tiếng Việt: Giuse Hmur – ngày một người Bahnar bước vào lịch sử đức tin {#tiếng-việt-giuse-hmur--ngày-một-người-bahnar-bước-vào-lịch-sử-đức-tin}
 
 *Kon Kơ Xâm, Tây Nguyên – ngày 28 tháng 12 năm 1853*
 
@@ -74,7 +74,7 @@ And Hmur's story reminds us that the history of evangelization is not only the h
 
 Nhưng câu chuyện về ông Hmur không chỉ nằm ở ngày ông được rửa tội. Đó còn là câu chuyện về một người đứng trước lựa chọn đức tin, giữa những tập tục lâu đời của cộng đồng và một con đường mới mà ông quyết định bước theo.
 
-### Một người chủ làng giữa buổi đầu truyền giáo
+### Một người chủ làng giữa buổi đầu truyền giáo {#một-người-chủ-làng-giữa-buổi-đầu-truyền-giáo}
 
 Đầu thập niên 1850, các thừa sai bắt đầu đặt nền móng cho hoạt động truyền giáo tại vùng Kon Tum. Kon Kơ Xâm trở thành một trong những trung tâm quan trọng dành cho người Bahnar. Trong những năm đầu, việc giao tiếp không hề dễ dàng: các thừa sai phải học tiếng địa phương, tìm hiểu phong tục và xây dựng quan hệ với dân làng.
 
@@ -82,7 +82,7 @@ Nhưng câu chuyện về ông Hmur không chỉ nằm ở ngày ông được r
 
 Sự giúp đỡ ấy có ý nghĩa đặc biệt trong bối cảnh lúc bấy giờ. Trước khi có thể giảng dạy giáo lý, các thừa sai phải học cách lắng nghe và giao tiếp với người dân. Ông Hmur, với vị trí của một người chủ làng, đã góp phần tạo nên nhịp cầu tiếp xúc ban đầu giữa hai cộng đồng.
 
-### Một quyết định không dễ dàng
+### Một quyết định không dễ dàng {#một-quyết-định-không-dễ-dàng}
 
 Theo lời kể của Dourisboure, ông Hmur đã trải qua một thời gian dài tìm hiểu giáo lý trước khi lãnh nhận Bí tích Thánh Tẩy. Ông phải đối diện với những quan niệm và tập tục đã gắn bó với đời sống gia đình, làng xóm từ nhiều thế hệ.
 
@@ -94,7 +94,7 @@ Ngày ông chuẩn bị lãnh nhận phép Rửa, linh mục Combes đề nghị
 
 Một số người trong làng tỏ ra kinh ngạc và sợ hãi. Họ không dễ dàng hiểu được hành động ấy. Đối với họ, những vật từng được gìn giữ qua nhiều năm không phải là những hòn đá bình thường.
 
-### Ngày 28 tháng 12 năm 1853
+### Ngày 28 tháng 12 năm 1853 {#ngày-28-tháng-12-năm-1853}
 
 Ngày 28 tháng 12 năm 1853, ông Hmur chính thức lãnh nhận Bí tích Thánh Tẩy và mang tên thánh Giuse. Sự kiện này được Giáo phận Kon Tum ghi nhận như một dấu mốc quan trọng trong lịch sử đón nhận Tin Mừng của người Bahnar tại vùng đất này.
 
@@ -106,7 +106,7 @@ Hồi ký còn kể rằng vợ ông, bà Jiêng, và một số người thân 
 
 Những chi tiết này cho thấy sự kiện năm 1853 không chỉ là một dấu mốc cá nhân. Nó trở thành một phần trong câu chuyện hình thành cộng đoàn Kitô hữu đầu tiên tại Kon Kơ Xâm.
 
-### Một dấu mốc trong lịch sử đức tin Bahnar
+### Một dấu mốc trong lịch sử đức tin Bahnar {#một-dấu-mốc-trong-lịch-sử-đức-tin-bahnar}
 
 Ngày nay, khi nhìn lại lịch sử truyền giáo tại Kon Tum, người ta thường nhắc đến những thừa sai đã đến vùng cao nguyên, học tiếng bản địa và soạn sách giáo lý bằng tiếng Bahnar. Nhưng câu chuyện của ông Hmur nhắc chúng ta rằng lịch sử ấy không chỉ được tạo nên bởi những người từ phương xa đến.
 

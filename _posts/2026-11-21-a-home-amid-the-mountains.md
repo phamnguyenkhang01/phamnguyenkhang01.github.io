@@ -40,7 +40,7 @@ Amid the mountains of northwestern Vietnam, the presence of the Church is someti
 
 <div lang="vi" markdown="1">
 
-## Tiếng Việt: Một mái nhà giữa núi rừng – nơi cộng đoàn H'Mông quy tụ trong đức tin
+## Tiếng Việt: Một mái nhà giữa núi rừng – nơi cộng đoàn H'Mông quy tụ trong đức tin {#tiếng-việt-một-mái-nhà-giữa-núi-rừng--nơi-cộng-đoàn-hmông-quy-tụ-trong-đức-tin}
 
 Có những cộng đoàn Công giáo nơi vùng cao Việt Nam mà hành trình giữ đạo không bắt đầu từ một ngôi nhà thờ khang trang, tiếng chuông ngân vang hay những hàng ghế ngay ngắn. Đôi khi, tất cả chỉ bắt đầu từ một mái nhà của người dân, nơi một nhóm tín hữu cùng nhau đọc kinh, cầu nguyện và tham dự Thánh lễ.
 
@@ -50,7 +50,7 @@ Ngày 13 tháng 12 năm 2025, tại nhà nguyện Trạm Tấu, 18 anh chị em 
 
 Đó là một dấu mốc đáng nhớ đối với cộng đoàn nhỏ bé này.
 
-### Khi một mái nhà trở thành nơi quy tụ
+### Khi một mái nhà trở thành nơi quy tụ {#khi-một-mái-nhà-trở-thành-nơi-quy-tụ}
 
 Điều khiến câu chuyện Trạm Tấu trở nên đặc biệt không chỉ nằm ở con số 18 người lãnh nhận các bí tích, mà còn ở hoàn cảnh sinh hoạt của cộng đoàn.
 
@@ -62,7 +62,7 @@ Thế nhưng, nhu cầu được quy tụ, được cầu nguyện và được 
 
 Đối với họ, việc có một nơi để cùng nhau tham dự Thánh lễ không đơn thuần là vấn đề cơ sở vật chất. Đó còn là mong ước có một mái nhà chung, nơi mọi người có thể gặp gỡ Thiên Chúa và nâng đỡ nhau trong cuộc sống.
 
-### Những bước chân nhỏ của Giáo hội giữa vùng cao
+### Những bước chân nhỏ của Giáo hội giữa vùng cao {#những-bước-chân-nhỏ-của-giáo-hội-giữa-vùng-cao}
 
 Trạm Tấu không phải là câu chuyện duy nhất về những cộng đoàn Công giáo người H'Mông tại miền núi phía Bắc.
 

@@ -112,6 +112,9 @@ main { padding-top: 24px; padding-bottom: 40px; }
   background: var(--surface); border-left: 4px solid var(--accent); border-radius: 8px;
 }
 .prose blockquote p { margin: 0; }
+.prose figure { margin: 32px 0; text-align: center; }
+.prose figure img { display: block; margin: 0 auto; max-height: 80vh; width: auto; }
+.prose figcaption { margin-top: 10px; font-size: 0.9rem; line-height: 1.5; color: var(--muted); }
 .back { margin-top: 40px; font-family: "Inter", sans-serif; font-size: 0.9rem; }
 .back a { text-decoration: none; }
 

@@ -82,7 +82,7 @@ For in the work of evangelization, people may plant and nurture, but it is God w
 
 <div lang="vi" markdown="1">
 
-## Tiếng Việt: Một hạt giống đức tin giữa núi rừng Tây Bắc
+## Tiếng Việt: Một hạt giống đức tin giữa núi rừng Tây Bắc {#tiếng-việt-một-hạt-giống-đức-tin-giữa-núi-rừng-tây-bắc}
 
 *Câu chuyện Mã A Thông và những gia đình người Mông đầu tiên đón nhận Tin Mừng tại Lào Cai*
 
@@ -90,7 +90,7 @@ Giữa những dãy núi trùng điệp của vùng Tây Bắc Việt Nam, nơi 
 
 Câu chuyện ấy gắn liền với một cái tên: **Mã A Thông**.
 
-### Một cánh cửa mở ra giữa núi rừng
+### Một cánh cửa mở ra giữa núi rừng {#một-cánh-cửa-mở-ra-giữa-núi-rừng}
 
 Đầu thế kỷ XX, việc loan báo Tin Mừng đến với cộng đồng người Mông tại Lào Cai vẫn còn nhiều khó khăn. Địa hình hiểm trở, các bản làng cách xa nhau, sự khác biệt về ngôn ngữ và phong tục khiến việc tiếp xúc với đồng bào không hề dễ dàng.
 
@@ -102,7 +102,7 @@ Trong hành trình truyền giáo tại Lào Cai, ngài chú trọng tiếp xúc
 
 Những cuộc tiếp xúc và nỗ lực truyền giáo ấy đã góp phần mở ra một chương mới trong lịch sử Công giáo của người Mông tại Lào Cai.
 
-### Năm gia đình đầu tiên
+### Năm gia đình đầu tiên {#năm-gia-đình-đầu-tiên}
 
 Năm 1921 đánh dấu một cột mốc đáng nhớ: năm gia đình người Mông tại Hầu Thào và Lao Chải đón nhận đức tin Công giáo.
 
@@ -114,7 +114,7 @@ Một năm sau, năm 1922, một ngôi nhà giảng đạo bằng gỗ được 
 
 Năm gia đình có thể không phải là một con số lớn. Nhưng trong lịch sử truyền giáo, đôi khi một cộng đoàn nhỏ bé lại là nơi khởi đầu cho một hành trình dài.
 
-### Tin Mừng không bén rễ trong một ngày
+### Tin Mừng không bén rễ trong một ngày {#tin-mừng-không-bén-rễ-trong-một-ngày}
 
 Điều đáng chú ý trong câu chuyện này không chỉ là những người đầu tiên theo đạo, mà còn là cách Tin Mừng dần tìm được chỗ đứng trong đời sống của cộng đồng người Mông.
 
@@ -128,7 +128,7 @@ Vì vậy, chúng ta không thể đơn giản hóa quyết định đón nhận
 
 Nhưng có một điều lịch sử đã ghi lại: từ những gia đình đầu tiên ấy, cộng đoàn Công giáo người Mông tại Lào Cai đã từng bước hình thành và tiếp tục tồn tại qua nhiều biến động.
 
-### Khi một hạt giống trở thành niềm hy vọng
+### Khi một hạt giống trở thành niềm hy vọng {#khi-một-hạt-giống-trở-thành-niềm-hy-vọng}
 
 Nhìn lại câu chuyện Mã A Thông, chúng ta có thể suy ngẫm về một hình ảnh quen thuộc trong Tin Mừng: hạt cải nhỏ bé.
 
