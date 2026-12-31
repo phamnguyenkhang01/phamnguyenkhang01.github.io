@@ -31,6 +31,8 @@ One ship's arrival in 1627 marked the beginning of an important new chapter in t
 
 ---
 
+<div lang="vi" markdown="1">
+
 ## Tiếng Việt: Một chương mới trong lịch sử Công giáo miền Bắc
 
 *Đàng Ngoài, năm 1627: một chuyến tàu cập bến đã mở ra một chương mới trong lịch sử Công giáo miền Bắc Việt Nam.*
@@ -40,7 +42,7 @@ Năm 1627, một chuyến tàu cập bến Đàng Ngoài, mở ra một giai đo
 Khi tiếp xúc với cộng đồng địa phương, dân làng đã tỏ ra tò mò trước những vị khách ngoại quốc. De Rhodes đã nghiên cứu tiếng Việt, nhờ đó ông có thể giao tiếp với dân làng và giới thiệu cho họ đức tin Kitô giáo.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/images/northern-vietnam-coastal-church.jpg" alt="Illustration of a Catholic church beside the Vietnamese coast" loading="lazy">
+  <img lang="en" src="{{ site.baseurl }}/assets/images/northern-vietnam-coastal-church.jpg" alt="Illustration of a Catholic church beside the Vietnamese coast" loading="lazy">
   <figcaption>Hình minh họa một cộng đoàn Công giáo ven biển Việt Nam, gợi nhớ đời sống đức tin đã hình thành qua nhiều thế hệ.</figcaption>
 </figure>
 
@@ -49,14 +51,17 @@ Sau đó, hai nhà truyền giáo tiến về Thăng Long, nơi chúa Trịnh Tr
 Nhưng con đường truyền giáo không hề bằng phẳng. Chỉ vài năm sau, năm 1630, de Rhodes phải rời Đàng Ngoài. Những khó khăn ấy không xóa bỏ những kết quả bước đầu, mà cho thấy công cuộc truyền giáo cần sự kiên trì và chịu đựng.
 
 <figure>
-  <img src="{{ site.baseurl }}/assets/images/catholic-procession-at-coastal-church.jpg" alt="Illustration of a Catholic procession in front of a coastal church" loading="lazy">
+  <img lang="en" src="{{ site.baseurl }}/assets/images/catholic-procession-at-coastal-church.jpg" alt="Illustration of a Catholic procession in front of a coastal church" loading="lazy">
   <figcaption>Hình minh họa một cuộc rước lễ tại một nhà thờ ven biển. Hình ảnh không khắc họa trực tiếp chuyến truyền giáo năm 1627.</figcaption>
 </figure>
 
 Một chuyến tàu cập bến năm 1627 đã mở ra một chương mới trong lịch sử Công giáo miền Bắc Việt Nam.
 
+</div>
+
 ---
 
-## Nguồn tư liệu / Historical reference
+## <span lang="vi">Nguồn tư liệu</span> / Historical reference {#nguồn-tư-liệu--historical-reference}
 
 - Giáo phận Thanh Hóa – Alexandre de Rhodes
+{: lang="vi"}

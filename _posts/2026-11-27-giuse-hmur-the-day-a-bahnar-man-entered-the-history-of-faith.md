@@ -64,6 +64,8 @@ And Hmur's story reminds us that the history of evangelization is not only the h
 
 ---
 
+<div lang="vi" markdown="1">
+
 ## Tiếng Việt: Giuse Hmur – ngày một người Bahnar bước vào lịch sử đức tin
 
 *Kon Kơ Xâm, Tây Nguyên – ngày 28 tháng 12 năm 1853*
@@ -116,10 +118,13 @@ Hơn một thế kỷ rưỡi đã trôi qua. Ngày 28 tháng 12 năm 1853 vẫn
 
 Và trong câu chuyện ấy, tên ông Hmur nhắc chúng ta nhớ rằng: lịch sử truyền giáo không chỉ là lịch sử của những người mang Tin Mừng đến, mà còn là lịch sử của những người đã mở lòng đón nhận và làm cho đức tin ấy trở thành một phần đời sống của chính cộng đồng mình.
 
+</div>
+
 ---
 
-## Nguồn tư liệu / Sources
+## <span lang="vi">Nguồn tư liệu</span> / Sources {#nguồn-tư-liệu--sources}
 
 1. Giáo phận Kon Tum – *Dân Làng Hồ*, Chương XIV: Tường thuật việc ông Hmur lãnh nhận phép Rửa ngày 28/12/1853.
 2. Giáo phận Kon Tum – *Dân Làng Hồ*, Chương XVII: Kể về đời sống của những Kitô hữu mới tại Kon Kơ Xâm và gia đình ông Hmur.
 3. Hội đồng Giám mục Việt Nam – *Đôi nét văn hóa, văn học Công giáo Tây Nguyên*: Bối cảnh hình thành các trung tâm truyền giáo và việc học tiếng Bahnar.
+{: lang="vi"}

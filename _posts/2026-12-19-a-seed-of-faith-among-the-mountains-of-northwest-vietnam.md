@@ -80,6 +80,8 @@ For in the work of evangelization, people may plant and nurture, but it is God w
 
 ---
 
+<div lang="vi" markdown="1">
+
 ## Tiếng Việt: Một hạt giống đức tin giữa núi rừng Tây Bắc
 
 *Câu chuyện Mã A Thông và những gia đình người Mông đầu tiên đón nhận Tin Mừng tại Lào Cai*
@@ -145,3 +147,5 @@ Có lẽ điều đáng suy ngẫm nhất không phải là một nhà truyền 
 Bởi lẽ, trong công cuộc loan báo Tin Mừng, con người có thể gieo trồng và chăm sóc, nhưng chính Thiên Chúa mới là Đấng làm cho hạt giống lớn lên.
 
 *"Tôi trồng, anh Apollô tưới, nhưng Thiên Chúa mới làm cho lớn lên."* (1 Cr 3,6)
+
+</div>

@@ -54,6 +54,8 @@ And there, amid the vast highlands of Central Vietnam, these simple encounters h
 
 ---
 
+<div lang="vi" markdown="1">
+
 ## Tiếng Việt: Trước khi rao giảng Tin Mừng, họ đã học tiếng nói của đại ngàn
 
 *Kon Tum, giữa thế kỷ XIX. Trên vùng đất Tây Nguyên còn xa lạ với nhiều người từ miền xuôi, những vị thừa sai bắt đầu một công việc tưởng chừng đơn giản: học tiếng nói của người Bahnar.*
@@ -105,3 +107,5 @@ Hơn một thế kỷ đã trôi qua kể từ những ngày đầu của miền
 Bởi đôi khi, hành trình loan báo Tin Mừng không bắt đầu bằng một bài giảng trước đám đông. Nó bắt đầu bằng việc ngồi xuống, lắng nghe một người dân địa phương nói từng từ, học cách gọi tên những điều quen thuộc trong cuộc sống của họ.
 
 Và giữa đại ngàn Tây Nguyên, chính những cuộc gặp gỡ bình dị ấy đã góp phần mở ra một chương mới trong lịch sử truyền giáo.
+
+</div>

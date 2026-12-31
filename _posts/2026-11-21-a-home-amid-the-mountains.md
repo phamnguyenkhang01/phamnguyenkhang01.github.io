@@ -38,6 +38,8 @@ Amid the mountains of northwestern Vietnam, the presence of the Church is someti
 
 ---
 
+<div lang="vi" markdown="1">
+
 ## Tiếng Việt: Một mái nhà giữa núi rừng – nơi cộng đoàn H'Mông quy tụ trong đức tin
 
 Có những cộng đoàn Công giáo nơi vùng cao Việt Nam mà hành trình giữ đạo không bắt đầu từ một ngôi nhà thờ khang trang, tiếng chuông ngân vang hay những hàng ghế ngay ngắn. Đôi khi, tất cả chỉ bắt đầu từ một mái nhà của người dân, nơi một nhóm tín hữu cùng nhau đọc kinh, cầu nguyện và tham dự Thánh lễ.
@@ -73,3 +75,5 @@ Mỗi cộng đoàn được hình thành, mỗi người được lãnh nhận 
 Câu chuyện Trạm Tấu vẫn còn đó những khó khăn chưa được giải quyết. Nhưng sự kiện 18 người lãnh nhận các Bí tích Khai Tâm vào tháng 12 năm 2025 là một dấu mốc đáng ghi nhớ.
 
 Giữa núi rừng Tây Bắc, đôi khi sự hiện diện của Giáo hội không được đo bằng những công trình lớn lao, mà bắt đầu từ một cộng đoàn nhỏ, một mái nhà mở cửa và những con người vẫn mong được cùng nhau sống đức tin.
+
+</div>
